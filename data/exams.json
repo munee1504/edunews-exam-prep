@@ -1,9 +1,33 @@
 {
   "schemaVersion": "2025.2-moet-vn",
-  "updatedAt": "2026-12-08T08:03:58.570Z",
-  "latestBatchId": "batch-2026-12-08-01",
-  "totalExams": 13,
+  "updatedAt": "2026-12-09T07:32:58.706Z",
+  "latestBatchId": "batch-2026-12-09-01",
+  "totalExams": 14,
   "exams": [
+    {
+      "schemaVersion": "2025.2-moet-vn",
+      "id": "exam-2026-12-09-1",
+      "title": "Đề Cập Nhật 2026-12-09 #1",
+      "topic": "Artificial Intelligence & Future of Work",
+      "difficulty": "Chuẩn cấu trúc",
+      "durationMinutes": 50,
+      "publishDate": "2026-12-09",
+      "dailyBatchId": "batch-2026-12-09-01",
+      "metadata": {
+        "examBoard": "MOET Vietnam (Chuẩn 2025+)",
+        "sourcePublication": {
+          "name": "The Guardian",
+          "outletType": "Major International News"
+        },
+        "pipeline": {
+          "publishDate": "2026-12-09",
+          "dailyBatchId": "batch-2026-12-09-01",
+          "collector": "GitHub-Actions-Gemini-Pipeline"
+        }
+      },
+      "vocabulary": [],
+      "sections": []
+    },
     {
       "schemaVersion": "2025.2-moet-vn",
       "id": "exam-2026-12-08-1",
